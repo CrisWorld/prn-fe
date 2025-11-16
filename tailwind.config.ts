@@ -10,7 +10,7 @@ const config: Config = {
   ],
   theme: {
     fontFamily: {
-
+ 
     },
     boxShadow: {
       primary: "4px 8px 30px 0 #b1c4da59",

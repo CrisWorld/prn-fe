@@ -18,7 +18,7 @@ const nextConfig = {
                 hostname: "fpt.com",
                 port: ""
             },
-            {
+            { 
                 protocol: "https",
                 hostname: "**",
                 port: "",
